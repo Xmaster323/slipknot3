@@ -1,0 +1,95 @@
+@charset "utf-8";
+.fuente1{
+    font-family: "Amarante", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: rgba(255,255,255,1.00);
+    font-size: 44px;
+}
+.fuemte22{
+    font-family: "Amarante", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: rgba(255,255,255,1.00);
+    font-size: 36px;
+}
+.fuente1ne{
+	font-family: "Amarante", serif;
+	font-weight: 400;
+	font-style: normal;
+	color: rgba(0,0,0,1.00);
+	font-size: 44px;
+}
+.parrafotitulo{
+	font-family: "Amarante", serif;
+	font-weight: 400;
+	font-style: normal;
+	color: rgba(255,20,24,1.00);
+	font-size: 36px;
+}
+.parrafo{
+	font-family: "Amarante", serif;
+	font-weight: 400;
+	font-style: normal;
+	color: rgba(255,255,255,1.00);
+	font-size: 16px;
+}
+.parrafo2{
+	font-family: "Amarante", serif;
+	font-weight: 400;
+	font-style: normal;
+	color: rgba(255,255,255,1.00);
+	font-size: 18px;
+}
+
+.bg-color {
+    background-color: rgba(0,2,41,1.00);
+}
+.texto-bl {
+    color: #FFFFFF;
+    font-family: Constantia, "Lucida Bright", "DejaVu Serif", Georgia, serif;
+}
+
+.logos {
+    width: auto;
+    height: 60px;
+}
+.adderall {
+    height: 396px;
+}
+.bg-tra {
+    background-color: rgba(251,251,251,0.13);
+}
+.centro {
+    padding-top: 128px;
+    padding-bottom: 12px;
+}
+.centrobtn1 {
+    left: 75px;
+    margin-left: 224px;
+    margin-bottom: 5px;
+    width: 167px;
+    height: 60px;
+}
+.aqui {
+    font-size: 40px;
+    padding-bottom: 0px;
+    padding-top: 0px;
+}
+.logofooteer {
+    margin-left: 424px;
+	
+
+
+}
+
+.boredes {
+    border-radius: 57px;
+}
+.boredes1 {
+	border-radius: 61px;
+}
+.bg-jumbo {
+	background-image: url(../images/slipknot-2019-1160x680.jpg);
+	background-size: auto auto;
+}
